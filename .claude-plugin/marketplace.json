@@ -1,0 +1,13 @@
+{
+  "name": "tokenwise-marketplace",
+  "owner": {
+    "name": "Sesh"
+  },
+  "plugins": [
+    {
+      "name": "tokenwise",
+      "source": ".",
+      "description": "Token optimization engine — intercepts prompts, rewrites for efficiency, tracks real usage, audits CLAUDE.md bloat."
+    }
+  ]
+}

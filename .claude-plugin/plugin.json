@@ -1,0 +1,9 @@
+{
+  "name": "tokenwise",
+  "description": "Token optimization engine — intercepts prompts, rewrites for efficiency, tracks real usage, audits CLAUDE.md bloat.",
+  "version": "0.3.0",
+  "author": {
+    "name": "Sesh"
+  },
+  "license": "MIT"
+}
